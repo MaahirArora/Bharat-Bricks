@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+networkx>=3.0
+mlflow
+scikit-learn
